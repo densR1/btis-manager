@@ -331,6 +331,7 @@
   .module-card:nth-child(6) { animation-delay: .30s; border-top-color: #d97706; }
   .module-card:nth-child(7) { animation-delay: .35s; border-top-color: #0f766e; }
     .module-card:nth-child(8) { animation-delay: .40s; border-top-color: #15803d; }
+  .module-card:nth-child(9) { animation-delay: .45s; border-top-color: #b45309; }
 
 
   @keyframes fadeUp {
@@ -357,6 +358,7 @@
   .bg6 { background: linear-gradient(135deg, #fff7ed 0%, #fed7aa 100%); box-shadow: 0 4px 12px rgba(234,88,12,0.12); }
   .bg7 { background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%); box-shadow: 0 4px 12px rgba(29,78,216,0.15); }
   .bg8 { background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%); box-shadow: 0 4px 12px rgba(21,128,61,0.15); }
+  .bg9 { background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%); box-shadow: 0 4px 12px rgba(180,83,9,0.15); }
 
   .card-body { flex: 1; }
 
@@ -1805,7 +1807,7 @@ input[name="ag-mode"]:checked ~ div > .ag-mode-title { color: var(--grn); }
   <div class="greeting-bar">
     <div class="greeting-stats">
       <div class="gstat">
-        <span class="gstat-val">8</span>
+        <span class="gstat-val">9</span>
         <span class="gstat-lbl">Modul</span>
       </div>
       <div class="gstat">
@@ -1900,6 +1902,16 @@ input[name="ag-mode"]:checked ~ div > .ag-mode-title { color: var(--grn); }
         <div class="card-title">BTIS Studies</div>
       </div>
       <div class="card-desc">Platform rencana pembelajaran dan penilaian Guru</div>
+      <div class="card-arrow">Buka →</div>
+    </div>
+
+    <!-- 9. Anecdotal Notes -->
+    <div class="module-card c9" onclick="window.open('https://anecdotal.bojanaislamicprimary.sch.id/l','_blank')">
+      <div class="card-header">
+        <div class="card-icon-wrap bg9"><svg viewBox="0 0 40 40" width="26" height="26" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="4" width="24" height="32" rx="3" fill="#b45309"/><rect x="10" y="11" width="14" height="2.5" rx="1.2" fill="#fde68a"/><rect x="10" y="17" width="16" height="2.5" rx="1.2" fill="#fde68a"/><rect x="10" y="23" width="10" height="2.5" rx="1.2" fill="#fde68a"/><path d="M27 33 L36 19 L39 21 L30 35 L26.5 36.5Z" fill="#f59e0b" stroke="#92400e" stroke-width="1"/></svg></div>
+        <div class="card-title">Anecdotal Notes</div>
+      </div>
+      <div class="card-desc">Catatan anekdot perilaku dan perkembangan siswa</div>
       <div class="card-arrow">Buka →</div>
     </div>
 
